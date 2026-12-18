@@ -2,7 +2,7 @@
   --royal-dark: #0b2545;
   --royal-mid: #1d4ed8;
   --royal-soft: #eff6ff;
-  --text-main: #0f172a;
+  --text-main: #0f131b;
   --text-muted: #475569;
   --border-light: #e2e8f0;
   --white: #ffffff;
@@ -10,4 +10,11 @@
 
 * {
   box-sizing: border-box;
+}
+
+body {
+  margin: 0px;
+  color: var(--text-main);
+  background-color: #f8fafc;
+  line-height: 1.5;
 }
