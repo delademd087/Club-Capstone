@@ -191,10 +191,10 @@ body {
   padding: 2.5rem 1.5rem;
 }
 
-.section h2 {
+.section h1 {
   margin: 0 0 0.6rem;
   color: #0b2545;
-  font-size: clamp(1.6rem, 2.5vw, 2.1rem);
+  font-size: clamp(1.85rem, 3.5vw, 2.5rem);
   text-align: center;
 }
 
@@ -206,35 +206,3 @@ body {
 }
 
 
-.card-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 1.25rem;
-  margin-top: 1.5rem;
-}
-
-.card {
-  background-color: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-top: 4px solid #0b2545;
-  border-radius: 10px;
-  padding: 1.5rem;
-  box-shadow: 0 4px 12px rgba(11, 37, 69, 0.05);
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
-}
-
-.card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 10px 22px rgba(11, 37, 69, 0.1);
-}
-
-.card h3 {
-  margin: 0 0 0.5rem;
-  color: #1d4ed8;
-  font-size: 1.15rem;
-}
-
-.card p {
-  margin: 0;
-  color: #334155;
-}
