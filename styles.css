@@ -574,3 +574,55 @@ body {
   font-size: 0.93rem;
   color: #475569;
 }
+
+@media (max-width: 767px) {
+  .navbar {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .navbar.open {
+    display: flex;
+  }
+}
+
+
+.menuToggle {
+  display: none;
+  background: transparent;
+  color: var(--white);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 4px;
+  padding: 0.25rem 0.55rem;
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+@media (max-width: 680px) {
+  .header {
+    flex-wrap: wrap;
+  }
+
+  .menuToggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .navbar {
+    display: none;
+    width: 100%;
+    margin-left: 0;
+    margin-top: 0.5rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .navbar.open {
+    display: flex;
+  }
+}
