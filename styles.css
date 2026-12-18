@@ -15,7 +15,7 @@
 body {
   margin: 0px;
   color: var(--text-main);
-  background-color: #f8fafc;
+  background-color: sky tint;
   line-height: 1.5;
 }
 
@@ -154,4 +154,87 @@ body {
   background-color: #2a66b3;
   border-color: #5692e0;
   transform: translateY(-3px);
+}
+
+
+.intro {
+  max-width: 1000px;
+  margin: 2.5rem auto;
+  padding: 2rem 2.25rem;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-left: 5px solid #1d4ed8;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(11, 37, 69, 0.06);
+}
+
+.intro h2 {
+  margin: 0 0 0.85rem;
+  color: #0b2545;
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+}
+
+.intro p {
+  margin: 0 0 0.85rem;
+  color: #334155;
+  font-size: 1.02rem;
+}
+
+.intro p:last-child {
+  margin-bottom: 0;
+}
+
+
+.section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem;
+}
+
+.section h2 {
+  margin: 0 0 0.6rem;
+  color: #0b2545;
+  font-size: clamp(1.6rem, 2.5vw, 2.1rem);
+  text-align: center;
+}
+
+.section-intro {
+  max-width: 64ch;
+  margin: 0 auto 2rem;
+  text-align: center;
+  color: #475569;
+}
+
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-top: 4px solid #0b2545;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(11, 37, 69, 0.05);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(11, 37, 69, 0.1);
+}
+
+.card h3 {
+  margin: 0 0 0.5rem;
+  color: #1d4ed8;
+  font-size: 1.15rem;
+}
+
+.card p {
+  margin: 0;
+  color: #334155;
 }
