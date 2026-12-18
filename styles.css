@@ -15,7 +15,7 @@
 body {
   margin: 0px;
   color: var(--text-main);
-  background-color: sky tint;
+  background-color: var(--royal-soft);
   line-height: 1.5;
 }
 
@@ -184,6 +184,32 @@ body {
   margin-bottom: 0;
 }
 
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-top: 4px solid #0b2545;
+  border-radius: 10px;
+  padding: 1.25rem;
+  box-shadow: 0 4px 12px rgba(11, 37, 69, 0.05);
+}
+
+.card h3 {
+  margin: 0 0 0.45rem;
+  color: #1d4ed8;
+  font-size: 1.1rem;
+}
+
+.card p {
+  margin: 0;
+  color: #334155;
+}
 
 .section {
   max-width: 1100px;
