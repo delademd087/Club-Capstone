@@ -498,3 +498,30 @@ body {
   grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
   gap: 0.85rem;
 }
+
+.meeting-details div {
+  background-color: #f8fafc;
+  border-left: 4px solid #1d4ed8;
+  padding: 0.7rem 0.9rem;
+  border-radius: 6px;
+}
+
+.meeting-details dt {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #1d4ed8;
+}
+
+.meeting-details dd {
+  margin: 0.25rem 0 0;
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.meeting-note {
+  margin: 0.75rem 0 0;
+  font-size: 0.93rem;
+  color: #475569;
+}
