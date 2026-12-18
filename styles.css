@@ -65,3 +65,47 @@ body {
 .navbar a:focus-visible {
   background-color: rgba(255, 255, 255, 0.15);
 }
+
+.footer {
+  background-color: var(--royal-dark);
+  color: var(--white);
+  padding: 1.1rem 1.5rem;
+  margin-top: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+}
+
+.footer-content p {
+  margin: 0;
+  font-size: 1.0rem;
+}
+
+.footer-content p + p {
+  color: #dbeafe;
+  font-size: 0.82rem;
+}
+
+.footer-nav {
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+}
+
+.footer-nav a {
+  color: var(--white);
+  text-decoration: none;
+  font-size: 1.0rem;
+}
+
+.footer-nav a:hover {
+  text-decoration: underline;
+}
+
+.footer-copy {
+  margin: 0;
+  font-size: 0.82rem;
+  color: #bfdbfe;
+}
