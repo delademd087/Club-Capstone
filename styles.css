@@ -450,3 +450,31 @@ body {
   border-color: #1d4ed8;
   box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.15);
 }
+
+.join-form textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+.join-form button[type="submit"] {
+  margin-top: 1.15rem;
+  align-self: flex-start;
+  background-color: #0b2545;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.8rem 1.75rem;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.join-form button[type="submit"]:hover,
+.join-form button[type="submit"]:focus-visible {
+  background-color: #1d4ed8;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(11, 37, 69, 0.06);
+}
