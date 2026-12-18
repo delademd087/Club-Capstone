@@ -109,3 +109,49 @@ body {
   font-size: 0.82rem;
   color: #bfdbfe;
 }
+
+.hero {
+  background:
+    radial-gradient(circle at top right, rgba(59, 130, 246, 0.35), transparent 45%),
+    linear-gradient(135deg, #0b2545 0%, #133b6b 60%, #1d4ed8 100%);
+  color: #ffffff;
+  padding: 4rem 1.5rem;
+  text-align: center;
+  border-bottom: 4px solid #2563eb;
+}
+
+.hero h1 {
+  margin: 0 auto 1rem;
+  max-width: 22ch;
+  font-family: Roboto, sans-serif;
+  font-size: clamp(2rem, 4.5vw, 3rem);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+
+.hero p {
+  margin: 0 auto 2rem;
+  max-width: 60ch;
+  font-size: 1.05rem;
+  color: #e2e8f0;
+}
+
+.hero .button {
+  background-color: #ffffff;
+  color: #0b2545;
+  border: 2px solid #ffffff;
+  border-radius: 8px;
+  padding: 0.85rem 1.5rem;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.hero .button:hover,
+.hero .button:focus-visible {
+  background-color: #dbeafe;
+  border-color: #dbeafe;
+  transform: translateY(-2px);
+}
